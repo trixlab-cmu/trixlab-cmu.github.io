@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- TODO: project title -->
+  <title>Project Title · TRIX Lab</title>
+  <meta name="description" content="One-sentence summary of the project." />
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+
+  <!--
+    PROJECT PAGE TEMPLATE
+    To make a new project page: copy this file to project/<short-name>.html,
+    put its images in images/projects/<short-name>/, and fill in each TODO.
+    These pages are not in the nav; link to them from projects.html / index.html.
+    Delete any section you don't need (e.g. no GitHub repo → delete that button).
+  -->
+
+  <header class="topbar light">
+    <div class="wrap">
+      <a class="home" href="../">TRIX <span>Lab</span></a>
+      <nav>
+        <a href="../projects.html" class="active">Projects</a>
+        <a href="../about.html">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page">
+    <article class="wrap proj">
+
+      <!-- TODO: title -->
+      <h1 class="proj-title">Project Title: A Short Subtitle Describing the Work</h1>
+
+      <div class="proj-byline">
+        <!-- TODO: authors. Link names to homepages if you like. -->
+        <div class="proj-authors">
+          <a href="https://vhshen.github.io">Vivian Shen</a>, Author Two, Author Three
+        </div>
+        <!-- TODO: venue -->
+        <div class="proj-venue">ACM CHI 2027</div>
+      </div>
+
+      <!-- TODO: hero figure. Replace the div with:
+           <img class="proj-hero" src="../images/projects/short-name/hero.jpg" alt="Describe the figure"> -->
+      <figure>
+        <div class="proj-hero"></div>
+        <!-- Optional caption; delete if not needed -->
+        <figcaption>Figure caption describing what the hero image shows.</figcaption>
+      </figure>
+
+      <section>
+        <h2>Abstract</h2>
+        <!-- TODO: abstract -->
+        <p>Paste the paper's abstract here. A typical abstract is one paragraph of 150–250 words describing the problem, the system or method, how it was evaluated, and what was found.</p>
+      </section>
+
+      <section>
+        <h2>Video</h2>
+        <!-- TODO: video. Replace the div with a YouTube embed, e.g.
+             <iframe class="proj-video" src="https://www.youtube-nocookie.com/embed/VIDEO_ID"
+                     title="Project video" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+                     allowfullscreen></iframe>
+             or a self-hosted file:
+             <video class="proj-video" src="../images/projects/short-name/video.mp4" controls playsinline></video> -->
+        <div class="proj-video"></div>
+      </section>
+
+      <!-- TODO: links. Delete any button you don't have yet. -->
+      <div class="proj-buttons">
+        <a class="btn" href="#">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg>
+          Paper PDF
+        </a>
+        <a class="btn" href="#">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg>
+          ACM DOI
+        </a>
+        <a class="btn" href="#">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 18l6-6-6-6"/><path d="M8 6l-6 6 6 6"/></svg>
+          GitHub Repository
+        </a>
+      </div>
+
+      <section>
+        <div class="cite-head">
+          <h2>Citation</h2>
+          <button class="copy" type="button" data-copy="cite-text">Copy</button>
+        </div>
+        <!-- TODO: plain-text citation (ACM format) -->
+        <p class="cite" id="cite-text">Vivian Shen, Author Two, and Author Three. 2027. Project Title: A Short Subtitle Describing the Work. In <em>Proceedings of the 2027 CHI Conference on Human Factors in Computing Systems</em> (CHI '27). Association for Computing Machinery, New York, NY, USA. https://doi.org/10.1145/XXXXXXX.XXXXXXX</p>
+      </section>
+
+      <section>
+        <div class="cite-head">
+          <h2>BibTeX</h2>
+          <button class="copy" type="button" data-copy="bibtex">Copy</button>
+        </div>
+        <!-- TODO: BibTeX. Keep it flush-left inside <pre> so the spacing stays right. -->
+<pre class="bibtex" id="bibtex">@inproceedings{shen2027project,
+  author    = {Shen, Vivian and Two, Author and Three, Author},
+  title     = {Project Title: A Short Subtitle Describing the Work},
+  year      = {2027},
+  booktitle = {Proceedings of the 2027 CHI Conference on Human Factors in Computing Systems},
+  series    = {CHI '27},
+  publisher = {Association for Computing Machinery},
+  address   = {New York, NY, USA},
+  doi       = {10.1145/XXXXXXX.XXXXXXX}
+}</pre>
+      </section>
+
+    </article>
+  </main>
+
+  <footer>
+    <div class="wrap">TRIX Lab · Entertainment Technology Center · Carnegie Mellon University</div>
+  </footer>
+
+  <script>
+    // "Copy" buttons for the citation and BibTeX
+    document.querySelectorAll('.copy').forEach(btn => {
+      btn.addEventListener('click', async () => {
+        const text = document.getElementById(btn.dataset.copy).innerText.trim();
+        try {
+          await navigator.clipboard.writeText(text);
+          btn.textContent = 'Copied';
+        } catch (e) {
+          btn.textContent = 'Press ⌘C';
+          const range = document.createRange();
+          range.selectNodeContents(document.getElementById(btn.dataset.copy));
+          const sel = getSelection(); sel.removeAllRanges(); sel.addRange(range);
+        }
+        setTimeout(() => (btn.textContent = 'Copy'), 1800);
+      });
+    });
+  </script>
+
+</body>
+</html>

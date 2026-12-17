@@ -3,11 +3,11 @@
 Source for https://trixlab-cmu.github.io (plain HTML/CSS, served by GitHub Pages from `main`).
 
 - `index.html` – home page (full-screen intro)
-- `research.html` – projects, grouped by year
+- `projects.html` – projects, grouped by year
 - `about.html` – about the lab + lab members
 - `style.css` – shared styles
 - `images/carousel/` – photos for the rotating carousel on the home page (4:3)
-- `images/research/` – project thumbnails (16:9)
+- `images/projects/<short-name>/` – a project's thumbnail (thumb.jpg, 16:9), hero figure and video
 - `images/people/` – headshots (square)
 
 To add a project or person, copy an existing block in the HTML (instructions are in comments at the top of each page).
