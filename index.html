@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TRIX Lab · Entertainment Technology Center · Carnegie Mellon University</title>
+  <meta name="description" content="TRIX Lab at Carnegie Mellon University." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="topbar light">
+    <div class="wrap">
+      <a class="home" href="./">TRIX <span>Lab</span></a>
+      <nav>
+        <a href="research.html">Projects</a>
+        <a href="about.html">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="intro">
+    <div class="wrap intro-grid">
+      <div class="intro-text">
+        <h1 class="lab-name">Tangible Realities and Interactive Experiences (TRIX) Lab</h1>
+        <div class="lab-affil"><a href="https://etc.cmu.edu">Entertainment Technology Center</a> <br> Carnegie Mellon University</div>
+
+        <p class="lab-blurb">We explore how novel interaction hardware and paradigms can change the way people experience physical, virtual, and mixed realities. Our work spans embedded systems, XR, and interaction design, and grows out of the belief that the most compelling interactions come from what we can make, touch, and feel.</p>
+      </div>
+
+      <!--
+        Photo carousel. Put photos in images/carousel/ and replace each
+        <div class="slide"></div> with, e.g.:
+        <img class="slide" src="images/carousel/photo1.jpg" alt="Short description">
+        Add or remove slides freely; the dots update on their own.
+      -->
+      <div class="carousel" aria-roledescription="carousel" aria-label="Lab photos">
+        <div class="slides">
+          <div class="slide"></div>
+          <div class="slide"></div>
+          <div class="slide"></div>
+        </div>
+        <div class="dots"></div>
+      </div>
+    </div>
+
+    <div class="wrap">
+      <p class="lab-note">TRIX Lab is headed by Prof. <a href="https://vhshen.github.io">Vivian Shen</a>. If you want to work with us, please check out our <a href="about.html">about page</a>.</p>
+    </div>
+  </main>
+
+  <script>
+    // Rotating photo carousel: fades to the next slide every few seconds.
+    (function () {
+      const root = document.querySelector('.carousel');
+      if (!root) return;
+      const slides = [...root.querySelectorAll('.slide')];
+      const dotsBox = root.querySelector('.dots');
+      const INTERVAL = 4500;
+      const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      let i = 0, timer = null;
+
+      const dots = slides.map((_, n) => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.setAttribute('aria-label', 'Show photo ' + (n + 1));
+        b.addEventListener('click', () => { show(n); restart(); });
+        dotsBox.appendChild(b);
+        return b;
+      });
+
+      function show(n) {
+        i = (n + slides.length) % slides.length;
+        slides.forEach((s, k) => s.classList.toggle('active', k === i));
+        dots.forEach((d, k) => d.setAttribute('aria-current', k === i));
+      }
+      function start() { if (!reduceMotion && slides.length > 1) timer = setInterval(() => show(i + 1), INTERVAL); }
+      function stop() { clearInterval(timer); timer = null; }
+      function restart() { stop(); start(); }
+
+      root.addEventListener('mouseenter', stop);
+      root.addEventListener('mouseleave', start);
+      if (slides.length < 2) dotsBox.hidden = true;
+      show(0);
+      start();
+    })();
+  </script>
+
+  <!-- ── Selected projects ── -->
+  <section id="highlights" class="home-section">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Selected projects</h2>
+        <a class="more" href="research.html">All projects →</a>
+      </div>
+
+      <!-- Pick 3 projects. Thumbnails: images/research/name.jpg (16:9) -->
+      <div class="highlights">
+        <a class="highlight" href="research.html">
+          <div class="thumb"></div>
+          <div class="venue">Venue 2026</div>
+          <h3>Project Title: A Short Subtitle</h3>
+          <p>One or two sentences on what the project does and why it matters.</p>
+        </a>
+        <a class="highlight" href="research.html">
+          <div class="thumb"></div>
+          <div class="venue">Venue 2026</div>
+          <h3>Another Project Title</h3>
+          <p>One or two sentences on what the project does and why it matters.</p>
+        </a>
+        <a class="highlight" href="research.html">
+          <div class="thumb"></div>
+          <div class="venue">Venue 2025</div>
+          <h3>An Earlier Project Title</h3>
+          <p>One or two sentences on what the project does and why it matters.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── News + Information ── -->
+  <section class="home-section alt">
+    <div class="wrap split">
+      <div>
+        <h2>News</h2>
+        <!-- Newest first. Copy an <li> to add an item. -->
+        <ul class="news">
+          <li><time>Nov 2026</time><span>The TRIX Lab website is live.</span></li>
+          <li><time>Oct 2026</time><span>Example: Our paper “Project Title” was accepted to Venue 2027.</span></li>
+          <li><time>Sep 2026</time><span>Example: We welcomed new Ph.D. students to the lab.</span></li>
+          <li><time>Aug 2026</time><span>Example: A lab member received an award or fellowship.</span></li>
+        </ul>
+      </div>
+
+      <div>
+        <h2>Information</h2>
+        <dl class="info">
+          <dt>Prospective students</dt>
+          <dd>We are NOT currently recruiting Ph.D. students.<br />
+          If you are are an undergraduate or masters student at CMU, or a Ph.D. student anywhere, please send an email if you're interested in collaborating.
+          </dd>
+
+          <dt>Contact</dt>
+          <dd>vhshen at cmu.edu</dd>
+
+          <dt>Location</dt>
+          <dd>Rm 3109, PTC Building<br />Entertainment Technology Center, Carnegie Mellon University<br />700 Technology Drive, Pittsburgh, PA 15219</dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">TRIX Lab · Entertainment Technology Center · Carnegie Mellon University</div>
+  </footer>
+
+</body>
+</html>
