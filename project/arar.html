@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Augmented Real-Audio Reality for HeARables · TRIX Lab</title>
+  <meta name="description" content="Augmented reality (AR) experiences are primarily visual experiences, driven by headsets, with comparatively little work exploring auditory AR. However, a…" />
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+
+  <!-- Project page (not in the nav). Images live in images/projects/arar/ -->
+  <header class="topbar light">
+    <div class="wrap">
+      <a class="home" href="../"><img src="../images/logo.png" alt="TRIX Lab" /></a>
+      <nav>
+        <a href="../projects.html" class="active">Projects</a>
+        <a href="../about.html">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page">
+    <article class="wrap proj">
+
+      <h1 class="proj-title">Augmented Real-Audio Reality for HeARables</h1>
+
+      <div class="proj-byline">
+        <div class="proj-authors"><a href="https://www.vivian-shen.com">Vivian Shen</a>, Chris Harrison</div>
+        <div class="proj-venue">TOCHI 2026</div>
+      </div>
+
+      <figure>
+        <img class="proj-hero" src="../images/projects/arar/hero.jpg" alt="Augmented Real-Audio Reality for HeARables" />
+      </figure>
+
+      <section>
+        <h2>Abstract</h2>
+        <p>Augmented reality (AR) experiences are primarily visual experiences, driven by headsets, with comparatively little work exploring auditory AR. However, a new generation of computational personal audio devices has emerged (sometimes called “hearables”) capable of digitizing and transforming the rich, spatial acoustic experiences omnipresent in our daily lives. We initiate this work by extending prior taxonomic efforts with a new taxonomy that organizes a substantial but disparate body of related work. Importantly, we use this to formalize the scope of audio experiences with related acoustic manipulations. We found that augmented real-audio reality is an under-explored domain in the literature. Thus, we also contribute a proof-of-concept system implementation that embodies our vision and definition of Augmented Real-Audio Reality (ARAR). Finally, through a formative user study, we characterize initial perceptual reactions to a variety of validated psychoacoustic applications, with preliminary results indicating that our pipeline significantly alters users’ experiences.</p>
+      </section>
+
+      <!-- To add a GitHub button, copy one <a class="btn"> and point it at the repo. -->
+      <div class="proj-buttons">
+        <a class="btn" href="https://dl.acm.org/doi/pdf/10.1145/3872840">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg>
+          Paper PDF
+        </a>
+        <a class="btn" href="https://doi.org/10.1145/3872840">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg>
+          ACM DOI
+        </a>
+      </div>
+
+      <section>
+        <h2>Video</h2>
+        <iframe class="proj-video" src="https://www.youtube-nocookie.com/embed/vF7AoEsunrY" title="Augmented Real-Audio Reality for HeARables video"
+                allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe>
+      </section>
+
+      <section>
+        <div class="cite-head">
+          <h2>Citation</h2>
+          <button class="copy" type="button" data-copy="cite-text">Copy</button>
+        </div>
+        <p class="cite" id="cite-text">Vivian Shen and Chris Harrison. 2026. Augmented Real-Audio Reality for HeARables. <em>ACM Transactions on Computer-Human Interaction</em> (December 2026). https://doi.org/10.1145/3872840</p>
+      </section>
+
+      <section>
+        <div class="cite-head">
+          <h2>BibTeX</h2>
+          <button class="copy" type="button" data-copy="bibtex">Copy</button>
+        </div>
+<pre class="bibtex" id="bibtex">@article{shen2026augmented,
+  author    = {Shen, Vivian and Harrison, Chris},
+  title     = {Augmented Real-Audio Reality for HeARables},
+  year      = {2026},
+  journal   = {ACM Transactions on Computer-Human Interaction},
+  month     = {dec},
+  publisher = {Association for Computing Machinery},
+  address   = {New York, NY, USA},
+  doi       = {10.1145/3872840},
+  url       = {https://doi.org/10.1145/3872840}
+}</pre>
+      </section>
+
+      <section class="proj-media">
+        <h2>Additional Media</h2>
+        <!--
+          Paper figures / extra photos. This whole section stays hidden until it
+          contains an image or video. Put files in images/projects/arar/media/ and add:
+          <figure>
+            <a href="../images/projects/arar/media/fig1.jpg"><img src="../images/projects/arar/media/fig1.jpg" alt="Describe the figure" loading="lazy" /></a>
+            <figcaption>Optional caption.</figcaption>
+          </figure>
+          Add class="wide" to a <figure> to make it span both columns.
+        -->
+        <div class="media-grid">
+        </div>
+      </section>
+
+    </article>
+  </main>
+
+  <footer>
+    <div class="wrap">TRIX Lab · Entertainment Technology Center · Carnegie Mellon University</div>
+  </footer>
+
+  <script>
+    // "Copy" buttons for the citation and BibTeX
+    document.querySelectorAll('.copy').forEach(btn => {
+      btn.addEventListener('click', async () => {
+        const el = document.getElementById(btn.dataset.copy);
+        try {
+          await navigator.clipboard.writeText(el.innerText.trim());
+          btn.textContent = 'Copied';
+        } catch (err) {
+          btn.textContent = 'Press ⌘C';
+          const range = document.createRange();
+          range.selectNodeContents(el);
+          const sel = getSelection(); sel.removeAllRanges(); sel.addRange(range);
+        }
+        setTimeout(() => (btn.textContent = 'Copy'), 1800);
+      });
+    });
+  </script>
+
+</body>
+</html>

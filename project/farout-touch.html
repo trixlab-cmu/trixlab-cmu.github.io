@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FarOut Touch · TRIX Lab</title>
+  <meta name="description" content="The ability to co-opt everyday surfaces for touch interactivity has been an area of HCI research for several decades. Ideally, a sensor operating in a…" />
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+
+  <!-- Project page (not in the nav). Images live in images/projects/farout-touch/ -->
+  <header class="topbar light">
+    <div class="wrap">
+      <a class="home" href="../"><img src="../images/logo.png" alt="TRIX Lab" /></a>
+      <nav>
+        <a href="../projects.html" class="active">Projects</a>
+        <a href="../about.html">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page">
+    <article class="wrap proj">
+
+      <h1 class="proj-title">FarOut Touch: Extending the Range of ad hoc Touch Sensing with Depth Cameras</h1>
+
+      <div class="proj-byline">
+        <div class="proj-authors"><a href="https://www.vivian-shen.com">Vivian Shen</a>, James Spann, Chris Harrison</div>
+        <div class="proj-venue">SUI 2021</div>
+      </div>
+      <div class="proj-award">Best Paper Award</div>
+
+      <figure>
+        <img class="proj-hero" src="../images/projects/farout-touch/pipeline.jpg" alt="FarOut Touch" />
+      </figure>
+
+      <section>
+        <h2>Abstract</h2>
+        <p>The ability to co-opt everyday surfaces for touch interactivity has been an area of HCI research for several decades. Ideally, a sensor operating in a device (such as a smart speaker) would be able to enable a whole room with touch sensing capabilities. Such a system could allow for software-defined light switches on walls, gestural input on countertops, and in general, more digitally flexible environments. While advances in depth sensors and computer vision have led to step-function improvements in the past, progress has slowed in recent years. We surveyed the literature and found that the very best ad hoc touch sensing systems are able to operate at ranges up to around 1.5 m. This limited range means that sensors must be carefully positioned in an environment to enable specific surfaces for interaction. In this research, we set ourselves the goal of doubling the sensing range of the current state of the art system. To achieve this goal, we leveraged an interesting finger ”denting” phenomena and adopted a marginal gains philosophy when developing our full stack. When put together, these many small improvements compound and yield a significant stride in performance. At 3 m range, our system offers a spatial accuracy of 0.98 cm with a touch segmentation accuracy of 96.1%, in line with prior systems operating at less than half the range. While more work remains to be done to achieve true room-scale ubiquity, we believe our system constitutes a useful advance over prior work.</p>
+      </section>
+
+      <!-- To add a GitHub button, copy one <a class="btn"> and point it at the repo. -->
+      <div class="proj-buttons">
+        <a class="btn" href="https://dl.acm.org/doi/pdf/10.1145/3485279.3485281">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg>
+          Paper PDF
+        </a>
+        <a class="btn" href="https://doi.org/10.1145/3485279.3485281">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg>
+          ACM DOI
+        </a>
+      </div>
+
+      <section>
+        <h2>Video</h2>
+        <iframe class="proj-video" src="https://www.youtube-nocookie.com/embed/lsxHwRtwPJo" title="FarOut Touch video"
+                allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe>
+      </section>
+
+      <section>
+        <div class="cite-head">
+          <h2>Citation</h2>
+          <button class="copy" type="button" data-copy="cite-text">Copy</button>
+        </div>
+        <p class="cite" id="cite-text">Vivian Shen, James Spann, and Chris Harrison. 2021. FarOut Touch: Extending the Range of ad hoc Touch Sensing with Depth Cameras. In <em>Proceedings of the 2021 ACM Symposium on Spatial User Interaction</em> (SUI '21). Association for Computing Machinery, New York, NY, USA, 12 pages. https://doi.org/10.1145/3485279.3485281</p>
+      </section>
+
+      <section>
+        <div class="cite-head">
+          <h2>BibTeX</h2>
+          <button class="copy" type="button" data-copy="bibtex">Copy</button>
+        </div>
+<pre class="bibtex" id="bibtex">@inproceedings{shen2021farout,
+  author    = {Shen, Vivian and Spann, James and Harrison, Chris},
+  title     = {FarOut Touch: Extending the Range of ad hoc Touch Sensing with Depth Cameras},
+  year      = {2021},
+  booktitle = {Proceedings of the 2021 ACM Symposium on Spatial User Interaction},
+  series    = {SUI '21},
+  pages     = {1--12},
+  publisher = {Association for Computing Machinery},
+  address   = {New York, NY, USA},
+  location  = {Virtual Event, USA},
+  doi       = {10.1145/3485279.3485281},
+  url       = {https://doi.org/10.1145/3485279.3485281}
+}</pre>
+      </section>
+
+      <section class="proj-media">
+        <h2>Additional Media</h2>
+        <!--
+          Paper figures / extra photos. This whole section stays hidden until it
+          contains an image or video. Put files in images/projects/farout-touch/media/ and add:
+          <figure>
+            <a href="../images/projects/farout-touch/media/fig1.jpg"><img src="../images/projects/farout-touch/media/fig1.jpg" alt="Describe the figure" loading="lazy" /></a>
+            <figcaption>Optional caption.</figcaption>
+          </figure>
+          Add class="wide" to a <figure> to make it span both columns.
+        -->
+        <div class="media-grid">
+        </div>
+      </section>
+
+    </article>
+  </main>
+
+  <footer>
+    <div class="wrap">TRIX Lab · Entertainment Technology Center · Carnegie Mellon University</div>
+  </footer>
+
+  <script>
+    // "Copy" buttons for the citation and BibTeX
+    document.querySelectorAll('.copy').forEach(btn => {
+      btn.addEventListener('click', async () => {
+        const el = document.getElementById(btn.dataset.copy);
+        try {
+          await navigator.clipboard.writeText(el.innerText.trim());
+          btn.textContent = 'Copied';
+        } catch (err) {
+          btn.textContent = 'Press ⌘C';
+          const range = document.createRange();
+          range.selectNodeContents(el);
+          const sel = getSelection(); sel.removeAllRanges(); sel.addRange(range);
+        }
+        setTimeout(() => (btn.textContent = 'Copy'), 1800);
+      });
+    });
+  </script>
+
+</body>
+</html>

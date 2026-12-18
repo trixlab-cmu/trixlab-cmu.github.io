@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kinethreads · TRIX Lab</title>
+  <meta name="description" content="Our bodies experience a wide variety of kinesthetic forces as we go about our daily lives, including the weight of held objects, contact with surfaces,…" />
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+
+  <!-- Project page (not in the nav). Images live in images/projects/kinethreads/ -->
+  <header class="topbar light">
+    <div class="wrap">
+      <a class="home" href="../"><img src="../images/logo.png" alt="TRIX Lab" /></a>
+      <nav>
+        <a href="../projects.html" class="active">Projects</a>
+        <a href="../about.html">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page">
+    <article class="wrap proj">
+
+      <h1 class="proj-title">Kinethreads: Soft Full-Body Haptic Exosuit using Low-Cost Motor-Pulley Mechanisms</h1>
+
+      <div class="proj-byline">
+        <div class="proj-authors"><a href="https://www.vivian-shen.com">Vivian Shen</a>, Chris Harrison</div>
+        <div class="proj-venue">UIST 2025</div>
+      </div>
+      <div class="proj-award">Winner, XR Devices and Interaction Products, Laval Virtual 2026</div>
+
+      <figure>
+        <img class="proj-hero" src="../images/projects/kinethreads/hero.jpg" alt="Kinethreads" />
+      </figure>
+
+      <section>
+        <h2>Abstract</h2>
+        <p>Our bodies experience a wide variety of kinesthetic forces as we go about our daily lives, including the weight of held objects, contact with surfaces, gravitational loads, and acceleration and centripetal forces while driving, to name just a few. These forces are crucial to realism, yet simply cannot be rendered with today’s consumer haptic suits, which primarily rely on arrays of vibration actuators built into vests. Rigid exoskeletons have more kinesthetic capability to apply forces directly to users’ joints, but are generally cumbersome to wear and cost many thousands of dollars. In this work, we present Kinethreads: a new full-body haptic exosuit design built around string-based motor-pulley mechanisms, which keeps our suit lightweight (&lt;5kg), soft and flexible, quick-to-wear (&lt;30 seconds), comparatively low-cost (~$400), and yet capable of rendering expressive, distributed, and forceful (up to 120N) effects. We detail our system design, implementation, and results from a multi-part performance evaluation and user study.</p>
+      </section>
+
+      <!-- To add a GitHub button, copy one <a class="btn"> and point it at the repo. -->
+      <div class="proj-buttons">
+        <a class="btn" href="https://dl.acm.org/doi/pdf/10.1145/3746059.3747755">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg>
+          Paper PDF
+        </a>
+        <a class="btn" href="https://doi.org/10.1145/3746059.3747755">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg>
+          ACM DOI
+        </a>
+      </div>
+
+      <section>
+        <h2>Video</h2>
+        <iframe class="proj-video" src="https://www.youtube-nocookie.com/embed/4ev0w_tbuw8" title="Kinethreads video"
+                allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe>
+      </section>
+
+      <section>
+        <div class="cite-head">
+          <h2>Citation</h2>
+          <button class="copy" type="button" data-copy="cite-text">Copy</button>
+        </div>
+        <p class="cite" id="cite-text">Vivian Shen and Chris Harrison. 2025. Kinethreads: Soft Full-Body Haptic Exosuit using Low-Cost Motor-Pulley Mechanisms. In <em>Proceedings of the 38th Annual ACM Symposium on User Interface Software and Technology</em> (UIST '25). Association for Computing Machinery, New York, NY, USA, 16 pages. https://doi.org/10.1145/3746059.3747755</p>
+      </section>
+
+      <section>
+        <div class="cite-head">
+          <h2>BibTeX</h2>
+          <button class="copy" type="button" data-copy="bibtex">Copy</button>
+        </div>
+<pre class="bibtex" id="bibtex">@inproceedings{shen2025kinethreads,
+  author    = {Shen, Vivian and Harrison, Chris},
+  title     = {Kinethreads: Soft Full-Body Haptic Exosuit using Low-Cost Motor-Pulley Mechanisms},
+  year      = {2025},
+  booktitle = {Proceedings of the 38th Annual ACM Symposium on User Interface Software and Technology},
+  series    = {UIST '25},
+  pages     = {1--16},
+  publisher = {Association for Computing Machinery},
+  address   = {New York, NY, USA},
+  location  = {Busan, Republic of Korea},
+  doi       = {10.1145/3746059.3747755},
+  url       = {https://doi.org/10.1145/3746059.3747755}
+}</pre>
+      </section>
+
+      <section class="proj-media">
+        <h2>Additional Media</h2>
+        <!--
+          Paper figures / extra photos. This whole section stays hidden until it
+          contains an image or video. Put files in images/projects/kinethreads/media/ and add:
+          <figure>
+            <a href="../images/projects/kinethreads/media/fig1.jpg"><img src="../images/projects/kinethreads/media/fig1.jpg" alt="Describe the figure" loading="lazy" /></a>
+            <figcaption>Optional caption.</figcaption>
+          </figure>
+          Add class="wide" to a <figure> to make it span both columns.
+        -->
+        <div class="media-grid">
+          <figure class="wide">
+            <a href="../images/projects/kinethreads/BodySchematic.jpg"><img src="../images/projects/kinethreads/BodySchematic.jpg" alt="The Kinethreads suit (front and back) and its string layout: which body regions are pulled, in which direction, and by which pulley mechanism." loading="lazy" /></a>
+            <figcaption>The Kinethreads suit (front and back) and its string layout: which body regions are pulled, in which direction, and by which pulley mechanism.</figcaption>
+          </figure>
+          <figure>
+            <a href="../images/projects/kinethreads/motor_schematic.jpg"><img src="../images/projects/kinethreads/motor_schematic.jpg" alt="Back of the suit: USB hub, driver PCB, and the head and body motor reels." loading="lazy" /></a>
+            <figcaption>Back of the suit: USB hub, driver PCB, and the head and body motor reels.</figcaption>
+          </figure>
+          <figure>
+            <a href="../images/projects/kinethreads/reelschematic.jpg"><img src="../images/projects/kinethreads/reelschematic.jpg" alt="A single motor reel: BLDC motor with AS5048A encoder, SimpleFOC Mini motor controller, and MOLLE mount." loading="lazy" /></a>
+            <figcaption>A single motor reel: BLDC motor with AS5048A encoder, SimpleFOC Mini motor controller, and MOLLE mount.</figcaption>
+          </figure>
+          <figure class="wide">
+            <a href="../images/projects/kinethreads/pulley.png"><img src="../images/projects/kinethreads/pulley.png" alt="Pulley configurations used to route strings and multiply force." loading="lazy" /></a>
+            <figcaption>Pulley configurations used to route strings and multiply force.</figcaption>
+          </figure>
+          <figure class="wide">
+            <a href="../images/projects/kinethreads/objects.jpg"><img src="../images/projects/kinethreads/objects.jpg" alt="Held objects: strings pull the hands down to render an object&#x27;s weight." loading="lazy" /></a>
+            <figcaption>Held objects: strings pull the hands down to render an object's weight.</figcaption>
+          </figure>
+          <figure class="wide">
+            <a href="../images/projects/kinethreads/boxing.jpg"><img src="../images/projects/kinethreads/boxing.jpg" alt="Boxing: impulse forces on the head and body when a punch lands." loading="lazy" /></a>
+            <figcaption>Boxing: impulse forces on the head and body when a punch lands.</figcaption>
+          </figure>
+          <figure class="wide">
+            <a href="../images/projects/kinethreads/rocket.jpg"><img src="../images/projects/kinethreads/rocket.jpg" alt="Spaceship launch: linear acceleration pulls the user back into their seat." loading="lazy" /></a>
+            <figcaption>Spaceship launch: linear acceleration pulls the user back into their seat.</figcaption>
+          </figure>
+          <figure class="wide">
+            <a href="../images/projects/kinethreads/app_table.png"><img src="../images/projects/kinethreads/app_table.png" alt="Force interactions rendered in each demo scene, by body region." loading="lazy" /></a>
+            <figcaption>Force interactions rendered in each demo scene, by body region.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+    </article>
+  </main>
+
+  <footer>
+    <div class="wrap">TRIX Lab · Entertainment Technology Center · Carnegie Mellon University</div>
+  </footer>
+
+  <script>
+    // "Copy" buttons for the citation and BibTeX
+    document.querySelectorAll('.copy').forEach(btn => {
+      btn.addEventListener('click', async () => {
+        const el = document.getElementById(btn.dataset.copy);
+        try {
+          await navigator.clipboard.writeText(el.innerText.trim());
+          btn.textContent = 'Copied';
+        } catch (err) {
+          btn.textContent = 'Press ⌘C';
+          const range = document.createRange();
+          range.selectNodeContents(el);
+          const sel = getSelection(); sel.removeAllRanges(); sel.addRange(range);
+        }
+        setTimeout(() => (btn.textContent = 'Copy'), 1800);
+      });
+    });
+  </script>
+
+</body>
+</html>

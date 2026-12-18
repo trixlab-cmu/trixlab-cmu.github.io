@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ControllerPose · TRIX Lab</title>
+  <meta name="description" content="We present a new and practical method for capturing user body pose in virtual reality experiences: integrating cameras into handheld controllers, where…" />
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+
+  <!-- Project page (not in the nav). Images live in images/projects/controllerpose/ -->
+  <header class="topbar light">
+    <div class="wrap">
+      <a class="home" href="../"><img src="../images/logo.png" alt="TRIX Lab" /></a>
+      <nav>
+        <a href="../projects.html" class="active">Projects</a>
+        <a href="../about.html">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page">
+    <article class="wrap proj">
+
+      <h1 class="proj-title">ControllerPose: Inside-Out Body Capture with VR Controller Cameras</h1>
+
+      <div class="proj-byline">
+        <div class="proj-authors">Karan Ahuja, <a href="https://www.vivian-shen.com">Vivian Shen</a>, Cathy Mengying Fang, Nathan Riopelle, Andy Kong, Chris Harrison</div>
+        <div class="proj-venue">CHI 2022</div>
+      </div>
+
+      <figure>
+        <img class="proj-hero" src="../images/projects/controllerpose/hero.jpg" alt="ControllerPose" />
+      </figure>
+
+      <section>
+        <h2>Abstract</h2>
+        <p>We present a new and practical method for capturing user body pose in virtual reality experiences: integrating cameras into handheld controllers, where batteries, computation and wireless communication already exist. By virtue of the hands operating in front of the user during many VR interactions, our controller-borne cameras can capture a superior view of the body for digitization. Our pipeline composites multiple camera views together, performs 3D body pose estimation, uses this data to control a rigged human model with inverse kinematics, and exposes the resulting user avatar to end user applications. We developed a series of demo applications illustrating the potential of our approach and more leg-centric interactions, such as balancing games and kicking soccer balls. We describe our proof-of-concept hardware and software, as well as results from our user study, which point to imminent feasibility.</p>
+      </section>
+
+      <!-- To add a GitHub button, copy one <a class="btn"> and point it at the repo. -->
+      <div class="proj-buttons">
+        <a class="btn" href="https://dl.acm.org/doi/pdf/10.1145/3491102.3502105">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg>
+          Paper PDF
+        </a>
+        <a class="btn" href="https://doi.org/10.1145/3491102.3502105">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg>
+          ACM DOI
+        </a>
+      </div>
+
+      <section>
+        <h2>Video</h2>
+        <iframe class="proj-video" src="https://www.youtube-nocookie.com/embed/5p_glarZOdU" title="ControllerPose video"
+                allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe>
+      </section>
+
+      <section>
+        <div class="cite-head">
+          <h2>Citation</h2>
+          <button class="copy" type="button" data-copy="cite-text">Copy</button>
+        </div>
+        <p class="cite" id="cite-text">Karan Ahuja, Vivian Shen, Cathy Mengying Fang, Nathan Riopelle, Andy Kong, and Chris Harrison. 2022. ControllerPose: Inside-Out Body Capture with VR Controller Cameras. In <em>Proceedings of the 2022 CHI Conference on Human Factors in Computing Systems</em> (CHI '22). Association for Computing Machinery, New York, NY, USA, 13 pages. https://doi.org/10.1145/3491102.3502105</p>
+      </section>
+
+      <section>
+        <div class="cite-head">
+          <h2>BibTeX</h2>
+          <button class="copy" type="button" data-copy="bibtex">Copy</button>
+        </div>
+<pre class="bibtex" id="bibtex">@inproceedings{ahuja2022controllerpose,
+  author    = {Ahuja, Karan and Shen, Vivian and Fang, Cathy Mengying and Riopelle, Nathan and Kong, Andy and Harrison, Chris},
+  title     = {ControllerPose: Inside-Out Body Capture with VR Controller Cameras},
+  year      = {2022},
+  booktitle = {Proceedings of the 2022 CHI Conference on Human Factors in Computing Systems},
+  series    = {CHI '22},
+  pages     = {1--13},
+  publisher = {Association for Computing Machinery},
+  address   = {New York, NY, USA},
+  location  = {New Orleans, LA, USA},
+  doi       = {10.1145/3491102.3502105},
+  url       = {https://doi.org/10.1145/3491102.3502105}
+}</pre>
+      </section>
+
+      <section class="proj-media">
+        <h2>Additional Media</h2>
+        <!--
+          Paper figures / extra photos. This whole section stays hidden until it
+          contains an image or video. Put files in images/projects/controllerpose/media/ and add:
+          <figure>
+            <a href="../images/projects/controllerpose/media/fig1.jpg"><img src="../images/projects/controllerpose/media/fig1.jpg" alt="Describe the figure" loading="lazy" /></a>
+            <figcaption>Optional caption.</figcaption>
+          </figure>
+          Add class="wide" to a <figure> to make it span both columns.
+        -->
+        <div class="media-grid">
+        </div>
+      </section>
+
+    </article>
+  </main>
+
+  <footer>
+    <div class="wrap">TRIX Lab · Entertainment Technology Center · Carnegie Mellon University</div>
+  </footer>
+
+  <script>
+    // "Copy" buttons for the citation and BibTeX
+    document.querySelectorAll('.copy').forEach(btn => {
+      btn.addEventListener('click', async () => {
+        const el = document.getElementById(btn.dataset.copy);
+        try {
+          await navigator.clipboard.writeText(el.innerText.trim());
+          btn.textContent = 'Copied';
+        } catch (err) {
+          btn.textContent = 'Press ⌘C';
+          const range = document.createRange();
+          range.selectNodeContents(el);
+          const sel = getSelection(); sel.removeAllRanges(); sel.addRange(range);
+        }
+        setTimeout(() => (btn.textContent = 'Copy'), 1800);
+      });
+    });
+  </script>
+
+</body>
+</html>

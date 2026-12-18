@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hapt-Aids · TRIX Lab</title>
+  <meta name="description" content="Wearables are becoming increasingly useful, primarily due to their activity-monitoring features that enable various healthcare applications. Everyday…" />
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+
+  <!-- Project page (not in the nav). Images live in images/projects/hapt-aids/ -->
+  <header class="topbar light">
+    <div class="wrap">
+      <a class="home" href="../"><img src="../images/logo.png" alt="TRIX Lab" /></a>
+      <nav>
+        <a href="../projects.html" class="active">Projects</a>
+        <a href="../about.html">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page">
+    <article class="wrap proj">
+
+      <h1 class="proj-title">Hapt-Aids: Self-Powered, On-Body Haptics for Activity Monitoring</h1>
+
+      <div class="proj-byline">
+        <div class="proj-authors"><a href="https://www.vivian-shen.com">Vivian Shen</a>, Xiaoying Yang, Chris Harrison, Yang Zhang</div>
+        <div class="proj-venue">UbiComp 2025</div>
+      </div>
+
+      <figure>
+        <img class="proj-hero" src="../images/projects/hapt-aids/hero.jpg" alt="Hapt-Aids" />
+      </figure>
+
+      <section>
+        <h2>Abstract</h2>
+        <p>Wearables are becoming increasingly useful, primarily due to their activity-monitoring features that enable various healthcare applications. Everyday devices like smartwatches, however, often have complex ecosystems and convoluted interfaces. These devices need constant charging and can be difficult to use, cumbersome for users interested in only simple applications. As an alternative, simpler everyday wearable, we present Hapt-Aids, self-powered on-body tags that passively monitor user activities and deliver haptic notifications. Our small-footprint devices 1) harvest energy from activity-specific sources, 2) use this energy as sensor information, and 3) convert this energy into haptic actuation using only analog hardware, without digital components or firmware. This structurally simple, triple-purpose design makes our system extremely low maintenance while being cost- and energy-efficient, leading to a friendly user experience. We present our proof-of-concept system design: a custom, unique architecture formed through theoretical modeling and evaluation studies, and we build four demo applications. Through in-lab benchmark testing and user studies, we demonstrate the potential of Hapt-Aids as alternative low-cost, easy-to-use wearables.</p>
+      </section>
+
+      <!-- To add a GitHub button, copy one <a class="btn"> and point it at the repo. -->
+      <div class="proj-buttons">
+        <a class="btn" href="https://dl.acm.org/doi/pdf/10.1145/3749468">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg>
+          Paper PDF
+        </a>
+        <a class="btn" href="https://doi.org/10.1145/3749468">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg>
+          ACM DOI
+        </a>
+      </div>
+
+      <section>
+        <h2>Video</h2>
+        <iframe class="proj-video" src="https://www.youtube-nocookie.com/embed/OD5lQnvcC_k" title="Hapt-Aids video"
+                allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe>
+      </section>
+
+      <section>
+        <div class="cite-head">
+          <h2>Citation</h2>
+          <button class="copy" type="button" data-copy="cite-text">Copy</button>
+        </div>
+        <p class="cite" id="cite-text">Vivian Shen, Xiaoying Yang, Chris Harrison, and Yang Zhang. 2025. Hapt-Aids: Self-Powered, On-Body Haptics for Activity Monitoring. <em>Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies</em> 9, 3 (September 2025), 26 pages. https://doi.org/10.1145/3749468</p>
+      </section>
+
+      <section>
+        <div class="cite-head">
+          <h2>BibTeX</h2>
+          <button class="copy" type="button" data-copy="bibtex">Copy</button>
+        </div>
+<pre class="bibtex" id="bibtex">@article{shen2025haptaids,
+  author    = {Shen, Vivian and Yang, Xiaoying and Harrison, Chris and Zhang, Yang},
+  title     = {Hapt-Aids: Self-Powered, On-Body Haptics for Activity Monitoring},
+  year      = {2025},
+  journal   = {Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies},
+  volume    = {9},
+  number    = {3},
+  month     = {sep},
+  pages     = {1--26},
+  publisher = {Association for Computing Machinery},
+  address   = {New York, NY, USA},
+  doi       = {10.1145/3749468},
+  url       = {https://doi.org/10.1145/3749468}
+}</pre>
+      </section>
+
+      <section class="proj-media">
+        <h2>Additional Media</h2>
+        <!--
+          Paper figures / extra photos. This whole section stays hidden until it
+          contains an image or video. Put files in images/projects/hapt-aids/media/ and add:
+          <figure>
+            <a href="../images/projects/hapt-aids/media/fig1.jpg"><img src="../images/projects/hapt-aids/media/fig1.jpg" alt="Describe the figure" loading="lazy" /></a>
+            <figcaption>Optional caption.</figcaption>
+          </figure>
+          Add class="wide" to a <figure> to make it span both columns.
+        -->
+        <div class="media-grid">
+        </div>
+      </section>
+
+    </article>
+  </main>
+
+  <footer>
+    <div class="wrap">TRIX Lab · Entertainment Technology Center · Carnegie Mellon University</div>
+  </footer>
+
+  <script>
+    // "Copy" buttons for the citation and BibTeX
+    document.querySelectorAll('.copy').forEach(btn => {
+      btn.addEventListener('click', async () => {
+        const el = document.getElementById(btn.dataset.copy);
+        try {
+          await navigator.clipboard.writeText(el.innerText.trim());
+          btn.textContent = 'Copied';
+        } catch (err) {
+          btn.textContent = 'Press ⌘C';
+          const range = document.createRange();
+          range.selectNodeContents(el);
+          const sel = getSelection(); sel.removeAllRanges(); sel.addRange(range);
+        }
+        setTimeout(() => (btn.textContent = 'Copy'), 1800);
+      });
+    });
+  </script>
+
+</body>
+</html>
